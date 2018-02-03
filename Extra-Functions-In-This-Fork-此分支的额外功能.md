@@ -1,2 +1,1 @@
-* Added option to open notifications when an SNS comment is received. 
-* 新增通知朋友圈新评论的开关。
+* Show notifications when receive an SNS comment. 通知朋友圈新评论。
